@@ -3193,11 +3193,12 @@
   {
     "Box_id": "39.0",
     "release_date": "2024/04/28",
+    "replicate_date": "2026/12/4",
     "size": "约5*10cm",
     "material": "亚克力、涤纶",
     "retail_price": "25元/抽",
     "type": "true",
-    "replicate": "false",
+    "replicate": "true",
     "Box_ImageUrl": "https://img.alicdn.com/imgextra/i4/2206488662066/O1CN01XOusje1R8HDyFNzxD_!!0-item_pic.jpg_q50.jpg",
     "character1": {
       "name": "维什戴尔",
