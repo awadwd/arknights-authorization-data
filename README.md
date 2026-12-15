@@ -108,6 +108,8 @@ Scan to experience the project
 | `Box_Id.json` | **核心数据**：盒号 → 盒信息 + 盒内干员 + 市价 | 94 盒 / 588 条角色记录 |
 | `Box_Index.json` | **轻量索引**：盒号 + 日期 + 干员名 + 封面，列表/搜索/日历页够用（由脚本生成） | 94 盒 / 约 26 KB（全量的 16%） |
 | `searchWord.json` | 搜索词表：中文名 / 英文名 / 日文名 / 外号 | 418 条 |
+| `Character_Style.json` | 卡面样式：干员英文名 / 阵营 / 干员主题色（底块色）/ 阵营主题色与精二彩窗渐变 | 446 干员 / 46 阵营 |
+| `Box_Colors.json` | 外盒 / 条带配色，按本项目 `Box_id` 重映射（来源 ctxz/txz `boxColors`） | 63 盒 |
 | `guessNew_Box_Id.json` | 官方未发布的新盒预测数据（字段与 `Box_Id.json` 一致） | 当前为空（`[]`），待录入 |
 | `Version.json` | 版本号与更新公告，客户端用于检查更新、弹公告 | 1 条 |
 | `image/` | 官方大图（音律联觉系列分年份存放于 `image/音律2021`~`音律2026`） | —— |
