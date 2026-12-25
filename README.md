@@ -1,6 +1,8 @@
 # 方舟通行证谷子查询工具 · 数据仓库
 
-**ArknightsAuthorization_Series-mirror**
+**arknights-authorization-data**
+
+> 仓库现名为 `awadwd/arknights-authorization-data`。旧名 `awadwd/ArknightsAuthorization_Series-mirror` 改名后由 GitHub 保持 301 重定向，已发布客户端里写死的旧 raw / jsDelivr 链接继续可用。**请勿再次改名，也不要新建占用旧名的仓库**，否则已发布客户端会 404。
 
 明日方舟通行证（谷子）查询工具的数据仓库。为 uni-app 客户端（微信小程序 / H5 / App）提供盒号数据、干员数据、官方大图与版本信息。
 
@@ -113,7 +115,6 @@ Scan to experience the project
 | `guessNew_Box_Id.json` | 官方未发布的新盒预测数据（字段与 `Box_Id.json` 一致） | 当前为空（`[]`），待录入 |
 | `Version.json` | 版本号与更新公告，客户端用于检查更新、弹公告 | 1 条 |
 | `image/` | 官方大图（音律联觉系列分年份存放于 `image/音律2021`~`音律2026`） | —— |
-| `resource/` | 早期开源数据副本（**已停止更新，请勿使用**，仅因外部链接仍引用而保留） | 85 盒 |
 | `assets/guide/通行证鉴假指南.png` | 通行证真伪鉴别指南 | —— |
 
 ### 4.1 `Box_Id.json`
@@ -212,14 +213,17 @@ python scripts/validate.py      # 本地校验（字段、键位连续性、条�
 
 | 源 | 地址 |
 |----|------|
-| jsDelivr (CDN) | `https://cdn.jsdelivr.net/gh/awadwd/ArknightsAuthorization_Series-mirror@main/Box_Id.json` |
-| GitHub Raw | `https://raw.githubusercontent.com/awadwd/ArknightsAuthorization_Series-mirror/main/Box_Id.json` |
+| jsDelivr (CDN) | `https://cdn.jsdelivr.net/gh/awadwd/arknights-authorization-data@main/Box_Id.json` |
+| GitHub Raw | `https://raw.githubusercontent.com/awadwd/arknights-authorization-data/main/Box_Id.json` |
 | GitCode 镜像 | `https://raw.gitcode.com/huangjinzhou1/ArknightsAuthorization_Series/raw/main/Box_Id.json` |
+
+> 旧仓库名 `ArknightsAuthorization_Series-mirror` 已被 GitHub 301 重定向到现名，上面的旧链接（已发布客户端里的）仍可访问；新接入请一律使用 `arknights-authorization-data`。
+> `resource/`（早期 85 盒副本）已于 2026-12 移除，仓库只保留根目录一份当前有效数据。
 
 ### 5.2 调用示例
 
 ```javascript
-const REPO = 'awadwd/ArknightsAuthorization_Series-mirror';
+const REPO = 'awadwd/arknights-authorization-data';
 const src = `https://cdn.jsdelivr.net/gh/${REPO}@main/Box_Id.json`;
 
 const boxes = await fetch(src).then(r => r.json());

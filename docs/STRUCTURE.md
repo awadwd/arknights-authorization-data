@@ -5,7 +5,7 @@
 | 角色 | 路径 | 是否可自由调整 |
 |------|------|----------------|
 | **客户端契约** | 根目录的 `Box_Id.json`、`searchWord.json`、`guessNew_Box_Id.json`、`Version.json` | ❌ 不可移动、不可改结构 |
-| **资料存档** | `image/`、`resource/`、`assets/` | ✅ 可整理 |
+| **资料存档** | `image/`、`assets/` | ✅ 可整理 |
 
 ---
 
@@ -31,8 +31,7 @@
 ├── assets/
 │   ├── covers/             盒图素材（散落图片归位于此）
 │   └── guide/              鉴别 / 说明类长图
-├── image/                 音律联觉官方大图，按年份分目录（音律2021~2026）
-└── resource/              早期开源数据副本（已停止更新，仅存档）
+└── image/                 音律联觉官方大图，按年份分目录（音律2021~2026）
 ```
 
 ---
@@ -42,10 +41,15 @@
 客户端把 URL **硬编码**在各页面里，例如：
 
 ```
-https://raw.githubusercontent.com/awadwd/ArknightsAuthorization_Series-mirror/main/Box_Id.json
-https://cdn.jsdelivr.net/gh/awadwd/ArknightsAuthorization_Series-mirror@main/Box_Id.json
+https://raw.githubusercontent.com/awadwd/arknights-authorization-data/main/Box_Id.json
+https://cdn.jsdelivr.net/gh/awadwd/arknights-authorization-data@main/Box_Id.json
 https://raw.gitcode.com/huangjinzhou1/ArknightsAuthorization_Series/raw/main/Box_Id.json
 ```
+
+> 仓库旧名 `awadwd/ArknightsAuthorization_Series-mirror` 由 GitHub 301 重定向到现名，已发布客户端里的旧链接仍可访问；
+> 新接入一律使用 `arknights-authorization-data`。**不要再次改名，也不要新建占用旧名的仓库**，否则已发布客户端会 404。
+>
+> 2026-12 起已移除 `resource/`（85 盒早期副本），仓库只保留根目录这一份有效数据；旧文件可从 git 历史取回。
 
 一旦文件路径变化，已发布的小程序 / App / H5 会全部 404，且**无法通过服务端修复**，
 只能等用户更新客户端。所以：
@@ -96,7 +100,7 @@ for (let i = 1; i <= n; i++) {
 
 ### 资源层面
 
-`assets/`、`image/`、`resource/` 可以自由整理，只要同步更新 README 里的引用。
+`assets/`、`image/` 可以自由整理，只要同步更新 README 里的引用。
 `image/QRCode.jpg` 与 `image/wechatCode.jpg` 被 README 直接引用，移动时记得一起改。
 
 ---
